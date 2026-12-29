@@ -19,6 +19,8 @@ A Python automation project that searches for images using Google Images, genera
 13. Repeats the process for all remaining queries.
 14. Displays a final summary of successful and failed operations.
 
+**Adjust the Gemini response waiting time** if the generated description appears incomplete. Increase the waiting time to allow Gemini to finish generating its response before extracting the text.
+
 ## Error Handling
 
 - If an error occurs during processing, the automation displays the failed query and the reason.
@@ -58,4 +60,4 @@ pip install playwright
 ![Telegram](screenshots/telegram.png)
 
 ### Execution Summary
-![Summary](screenshots/summary.png)
+![Summary](screenshots/execution.png)
